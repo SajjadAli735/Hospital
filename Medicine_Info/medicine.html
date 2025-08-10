@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medicine Info - HealthFirst Hospital</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="medicine.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <span class="fw-bold text-white">HealthFirst Hospital</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html"
+                ><i class="fas fa-home me-1"></i>Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#"
+                ><i class="fas fa-pills me-1"></i>Medicine Info</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Doctor_Profile page/doctors.html">
+                <i class="fas fa-user-md me-1"></i>Doctors
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Contact_ Appointment/Contact.html">
+                <i class="fas fa-phone me-1"></i>Contact
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../About_Us/about.html"
+                ><i class="fas fa-info-circle me-1"></i>About</a
+              >
+            </li>
+          </ul>
+          <div class="d-flex">
+            <button class="btn btn-outline-primary me-2">
+              <i class="fas fa-sign-in-alt me-1"></i>Login
+            </button>
+            <button class="btn btn-primary">
+              <i class="fas fa-user-plus me-1"></i>Sign Up
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section py-5 text-white text-center">
+      <div class="container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-8">
+            <h1 class="display-4 fw-bold mb-3">
+              Find the Right Medicine for You
+            </h1>
+            <p class="lead mb-4">
+              Explore our comprehensive database of medicines, discover their
+              uses, and stay healthy with HealthFirst Hospital.
+            </p>
+            <form class="d-flex justify-content-center">
+              <input
+                type="text"
+                class="form-control form-control-lg w-50 me-2"
+                placeholder="Search for medicines..."
+              />
+              <button class="btn btn-light btn-lg" type="button">
+                <i class="fas fa-search"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Medicine Categories</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3 col-sm-6">
+            <div class="category-card text-center p-4">
+              <div class="category-icon mb-3">
+                <i class="fas fa-head-side-cough"></i>
+              </div>
+              <h5 class="fw-bold">Pain Relief</h5>
+              <p class="text-muted">
+                Analgesics and pain management medications
+              </p>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="category-card text-center p-4">
+              <div class="category-icon mb-3">
+                <i class="fas fa-bacteria"></i>
+              </div>
+              <h5 class="fw-bold">Antibiotics</h5>
+              <p class="text-muted">Bacterial infection treatments</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="category-card text-center p-4">
+              <div class="category-icon mb-3">
+                <i class="fas fa-apple-alt"></i>
+              </div>
+              <h5 class="fw-bold">Vitamins & Supplements</h5>
+              <p class="text-muted">
+                Essential nutrients and dietary supplements
+              </p>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="category-card text-center p-4">
+              <div class="category-icon mb-3">
+                <i class="fas fa-heartbeat"></i>
+              </div>
+              <h5 class="fw-bold">Cardiac Medicines</h5>
+              <p class="text-muted">Heart and cardiovascular medications</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sliders" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Featured Medicines</h2>
+
+        <h4 class="mb-3">Pain Relief</h4>
+        <div
+          id="painReliefCarousel"
+          class="carousel slide mb-5"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Panadol</h5>
+                      <span class="badge bg-primary mb-3">Pain Relief</span>
+                      <p class="text-muted mb-3">
+                        Effective pain reliever and fever reducer
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 20</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-head-side-cough"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Ibuprofen</h5>
+                      <span class="badge bg-primary mb-3">Pain Relief</span>
+                      <p class="text-muted mb-3">
+                        Non-steroidal anti-inflammatory drug
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 25</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Aspirin</h5>
+                      <span class="badge bg-primary mb-3">Pain Relief</span>
+                      <p class="text-muted mb-3">
+                        Pain reliever and blood thinner
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 15</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Diclofenac</h5>
+                      <span class="badge bg-primary mb-3">Pain Relief</span>
+                      <p class="text-muted mb-3">
+                        Used to treat pain and inflammation
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 30</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Paracetamol</h5>
+                      <span class="badge bg-primary mb-3">Pain Relief</span>
+                      <p class="text-muted mb-3">
+                        Commonly used for mild to moderate pain
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 18</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#painReliefCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#painReliefCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <h4 class="mb-3 mt-5">Antibiotics</h4>
+        <div
+          id="antibioticsCarousel"
+          class="carousel slide mb-5"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-bacteria"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Amoxicillin</h5>
+                      <span class="badge bg-warning text-dark mb-3"
+                        >Antibiotics</span
+                      >
+                      <p class="text-muted mb-3">
+                        Broad-spectrum antibiotic for infections
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 150</span>
+                        <span class="badge bg-warning text-dark">Rx</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-bacteria"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Ciprofloxacin</h5>
+                      <span class="badge bg-warning text-dark mb-3"
+                        >Antibiotics</span
+                      >
+                      <p class="text-muted mb-3">
+                        Used for bacterial infections
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 120</span>
+                        <span class="badge bg-warning text-dark">Rx</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-bacteria"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Azithromycin</h5>
+                      <span class="badge bg-warning text-dark mb-3"
+                        >Antibiotics</span
+                      >
+                      <p class="text-muted mb-3">
+                        Treats respiratory and other infections
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 180</span>
+                        <span class="badge bg-warning text-dark">Rx</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-bacteria"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Doxycycline</h5>
+                      <span class="badge bg-warning text-dark mb-3"
+                        >Antibiotics</span
+                      >
+                      <p class="text-muted mb-3">
+                        Used for a variety of infections
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 160</span>
+                        <span class="badge bg-warning text-dark">Rx</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#antibioticsCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#antibioticsCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <h4 class="mb-3 mt-5">Vitamins & Supplements</h4>
+        <div
+          id="vitaminsCarousel"
+          class="carousel slide mb-5"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Vitamin C</h5>
+                      <span class="badge bg-info mb-3">Vitamins</span>
+                      <p class="text-muted mb-3">Boosts immune system</p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 50</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Vitamin D</h5>
+                      <span class="badge bg-info mb-3">Vitamins</span>
+                      <p class="text-muted mb-3">Supports bone health</p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 60</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="medicine-card h-100">
+                    <div class="medicine-header">
+                      <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="medicine-body p-4">
+                      <h5 class="fw-bold mb-2">Multivitamin</h5>
+                      <span class="badge bg-info mb-3">Vitamins</span>
+                      <p class="text-muted mb-3">General health supplement</p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="h5 text-success mb-0">Rs. 80</span>
+                        <span class="badge bg-success">OTC</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#vitaminsCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#vitaminsCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <section class="py-5 bg-light">
+          <div class="container">
+            <h4 class="mb-3 mt-5">Cardiac Medicines</h4>
+            <div
+              id="cardiacCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Lisinopril</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            ACE inhibitor for blood pressure control
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 200</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Atenolol</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Beta-blocker for heart conditions
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 170</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Metoprolol</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Used for high blood pressure
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 180</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Enalapril</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Treats high blood pressure and heart failure
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 160</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Ramipril</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            ACE inhibitor for hypertension
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 210</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Bisoprolol</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Beta-blocker for heart failure
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 190</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Carvedilol</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Used for heart failure and hypertension
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 220</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Losartan</h5>
+                          <span class="badge bg-danger mb-3">Cardiac</span>
+                          <p class="text-muted mb-3">
+                            Angiotensin receptor blocker
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 230</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#cardiacCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#cardiacCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Diabetes Medicines</h4>
+            <div
+              id="diabetesCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Metformin</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Oral diabetes medication
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 120</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Insulin</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Hormone for blood sugar control
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 300</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Glipizide</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Helps control blood sugar
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 110</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Gliclazide</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Used for type 2 diabetes
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 130</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Sitagliptin</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            DPP-4 inhibitor for diabetes
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 140</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Vildagliptin</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Used for type 2 diabetes
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 150</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Glimepiride</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            Sulfonylurea for diabetes
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 125</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-syringe"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Dapagliflozin</h5>
+                          <span class="badge bg-secondary mb-3">Diabetes</span>
+                          <p class="text-muted mb-3">
+                            SGLT2 inhibitor for diabetes
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 160</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#diabetesCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#diabetesCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Gastrointestinal Medicines</h4>
+            <div
+              id="gastroCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Omeprazole</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">
+                            Proton pump inhibitor for acid reflux
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 180</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Ranitidine</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">Reduces stomach acid</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 90</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Esomeprazole</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">Treats GERD and ulcers</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 200</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Domperidone</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">
+                            Used for nausea and vomiting
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 85</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Pantoprazole</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">
+                            Treats acid reflux and ulcers
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 140</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Loperamide</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">Used for diarrhea</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 60</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Rabeprazole</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">
+                            Treats acid reflux and ulcers
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 150</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-stomach"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Sucralfate</h5>
+                          <span class="badge bg-success mb-3"
+                            >Gastrointestinal</span
+                          >
+                          <p class="text-muted mb-3">Used for ulcers</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 100</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#gastroCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#gastroCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Allergy Medicines</h4>
+            <div
+              id="allergyCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Cetirizine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Antihistamine for allergy relief
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 40</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Loratadine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Non-drowsy allergy relief
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 45</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Fexofenadine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Relieves allergy symptoms
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 55</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Chlorpheniramine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Used for allergy and cold
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 35</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Desloratadine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Long-acting antihistamine
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 60</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Levocetirizine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Used for allergy symptoms
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 50</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Diphenhydramine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            First-generation antihistamine
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 38</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Promethazine</h5>
+                          <span class="badge bg-info mb-3">Allergy</span>
+                          <p class="text-muted mb-3">
+                            Used for allergy and motion sickness
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 42</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#allergyCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#allergyCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Eye/Ear Medicines</h4>
+            <div
+              id="eyeEarCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Ciprofloxacin Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Used for eye/ear infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 70</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Tobramycin Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">Antibiotic for eye/ear</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 80</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Chloramphenicol Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Used for bacterial infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 65</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Ofloxacin Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Treats eye/ear infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 75</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Gentamicin Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">Antibiotic for eye/ear</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 68</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Neomycin Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Used for bacterial infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 72</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Polymyxin B Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Used for eye/ear infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 78</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Dexamethasone Drops</h5>
+                          <span class="badge bg-primary mb-3">Eye/Ear</span>
+                          <p class="text-muted mb-3">
+                            Steroid for inflammation
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 82</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#eyeEarCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#eyeEarCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Skin Medicines</h4>
+            <div
+              id="skinCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Hydrocortisone Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Used for skin inflammation
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 60</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Clotrimazole Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Antifungal for skin infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 55</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Mupirocin Ointment</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Antibiotic for skin infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 70</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Betamethasone Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Steroid for skin inflammation
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 65</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Neomycin Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Antibiotic for skin infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 58</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Fusidic Acid Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">
+                            Used for skin infections
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 62</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Clobetasol Cream</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">Strong steroid for skin</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 75</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-allergies"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Povidone Iodine Ointment</h5>
+                          <span class="badge bg-warning text-dark mb-3"
+                            >Skin</span
+                          >
+                          <p class="text-muted mb-3">Antiseptic for wounds</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 50</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#skinCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#skinCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+            <h4 class="mb-3 mt-5">Cough & Cold Medicines</h4>
+            <div
+              id="coughColdCarousel"
+              class="carousel slide mb-5"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Dextromethorphan</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">Cough suppressant</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 35</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Guaifenesin</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">
+                            Expectorant for chest congestion
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 40</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Bromhexine</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">Mucolytic for cough</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 38</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Ambroxol</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">
+                            Used for productive cough
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 42</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Phenylephrine</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">
+                            Decongestant for nasal relief
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 36</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Chlorpheniramine</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">
+                            Antihistamine for cold symptoms
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 39</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Codeine</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">
+                            Prescription cough suppressant
+                          </p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 60</span>
+                            <span class="badge bg-warning text-dark">Rx</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="medicine-card h-100">
+                        <div class="medicine-header">
+                          <i class="fas fa-head-side-cough"></i>
+                        </div>
+                        <div class="medicine-body p-4">
+                          <h5 class="fw-bold mb-2">Levocloperastine</h5>
+                          <span class="badge bg-primary mb-3">Cough/Cold</span>
+                          <p class="text-muted mb-3">Used for dry cough</p>
+                          <div
+                            class="d-flex justify-content-between align-items-center"
+                          >
+                            <span class="h5 text-success mb-0">Rs. 44</span>
+                            <span class="badge bg-success">OTC</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#coughColdCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#coughColdCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <footer id="footer" class="bg-dark text-white py-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>HealthFirst Hospital</h5>
+            <p class="mb-1">
+              Providing comprehensive healthcare information and services.
+            </p>
+            <p class="mb-0">
+              📞 +92-309-3305975 | ✉️ Sajjadaliabro4955@gmail.com
+            </p>
+          </div>
+
+          <div class="col-md-6 text-md-end">
+            <div class="mb-2">
+              <a href="#" class="text-white me-2"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-white me-2"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-white me-2"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+            <p class="mb-0">
+              &copy; 2025 HealthFirst Hospital. All rights reserved.<br />
+              Made by <strong>Sajjad Ali Abro</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

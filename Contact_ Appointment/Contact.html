@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthFirst - Contact & Appointment</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="apppointment.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <div class="brand-icon me-2">
+            <i class="bi bi-heart-pulse-fill text-primary"></i>
+          </div>
+          <span class="fw-bold text-primary">HealthFirst</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html"
+                ><i class="bi bi-house me-1"></i>Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Medicine_Info/medicine.html">
+                <i class="fas fa-pills me-1"></i>Medicine
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Doctor_Profile page/doctors.html"
+                ><i class="bi bi-people me-1"></i>Doctors</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#"
+                ><i class="bi bi-telephone me-1"></i>Contact</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../About_Us/about.html"
+                ><i class="fas fa-info-circle me-1"></i>About</a
+              >
+            </li>
+            <li class="nav-item ms-lg-3">
+              <button
+                class="btn btn-primary btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#loginModal"
+              >
+                <i class="bi bi-person me-1"></i>Login
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div class="hero-background"></div>
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <h1 class="hero-title">Your Health, Our Priority</h1>
+              <p class="hero-subtitle">
+                Connect with our healthcare professionals and schedule your
+                appointment with ease. We're committed to providing you with the
+                best medical care experience.
+              </p>
+              <div class="hero-buttons">
+                <button
+                  class="btn btn-primary btn-lg me-3 mb-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#appointmentModal"
+                >
+                  <i class="bi bi-calendar-check me-2"></i>Book Appointment
+                </button>
+                <button
+                  class="btn btn-outline-light btn-lg mb-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#contactModal"
+                >
+                  <i class="bi bi-envelope me-2"></i>Contact Us
+                </button>
+              </div>
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <div class="stat-number">500+</div>
+                  <div class="stat-label">Happy Patients</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">50+</div>
+                  <div class="stat-label">Expert Doctors</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">24/7</div>
+                  <div class="stat-label">Support</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image">
+              <img
+                src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                alt="Healthcare"
+                class="img-fluid rounded-4 shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-info-section py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+              We're here to help and answer any questions you might have
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <h5>Visit Us</h5>
+              <p>
+                123 Healthcare Avenue<br />Medical District, MD 12345<br />United
+                States
+              </p>
+              <a href="#" class="contact-link"
+                >Get Directions <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <h5>Call Us</h5>
+              <p>
+                Emergency: (555) 123-4567<br />Appointments: (555) 987-6543<br />General:
+                (555) 456-7890
+              </p>
+              <a href="tel:+15551234567" class="contact-link"
+                >Call Now <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <h5>Email Us</h5>
+              <p>
+                info@healthfirst.com<br />appointments@healthfirst.com<br />emergency@healthfirst.com
+              </p>
+              <a href="mailto:info@healthfirst.com" class="contact-link"
+                >Send Email <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">
+              Comprehensive healthcare services tailored to your needs
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-heart-pulse"></i>
+              </div>
+              <h5>Primary Care</h5>
+              <p>
+                Comprehensive health checkups and preventive care for you and
+                your family.
+              </p>
+              <div class="service-features">
+                <span class="feature-tag">Checkups</span>
+                <span class="feature-tag">Vaccinations</span>
+                <span class="feature-tag">Screenings</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-stethoscope"></i>
+              </div>
+              <h5>Specialist Care</h5>
+              <p>
+                Expert consultation with specialized doctors across various
+                medical fields.
+              </p>
+              <div class="service-features">
+                <span class="feature-tag">Cardiology</span>
+                <span class="feature-tag">Neurology</span>
+                <span class="feature-tag">Orthopedics</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-calendar-event"></i>
+              </div>
+              <h5>Emergency Care</h5>
+              <p>
+                24/7 emergency medical services with state-of-the-art
+                facilities.
+              </p>
+              <div class="service-features">
+                <span class="feature-tag">24/7</span>
+                <span class="feature-tag">Trauma</span>
+                <span class="feature-tag">ICU</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-clipboard2-pulse"></i>
+              </div>
+              <h5>Lab Services</h5>
+              <p>
+                Comprehensive diagnostic testing with quick and accurate
+                results.
+              </p>
+              <div class="service-features">
+                <span class="feature-tag">Blood Tests</span>
+                <span class="feature-tag">Imaging</span>
+                <span class="feature-tag">Biopsies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-choose-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h2 class="section-title">Why Choose HealthFirst?</h2>
+            <p class="section-subtitle">
+              We provide exceptional healthcare with a focus on patient comfort
+              and advanced medical technology.
+            </p>
+
+            <div class="features-list">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>Certified Excellence</h5>
+                  <p>
+                    Accredited by top healthcare organizations with highest
+                    safety standards.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>24/7 Availability</h5>
+                  <p>
+                    Round-the-clock medical care and emergency services when you
+                    need them most.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="bi bi-people"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>Expert Team</h5>
+                  <p>
+                    Experienced doctors and medical professionals dedicated to
+                    your health.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="why-choose-image">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1681843126728-04eab730febe?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bWVkaWNhbCUyMHRlYW18ZW58MHx8MHx8fDA%3D"
+                alt="Medical Team"
+                class="img-fluid rounded-4 shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="modal fade"
+      id="contactModal"
+      tabindex="-1"
+      aria-labelledby="contactModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div class="modal-header bg-primary text-white border-0">
+            <h5 class="modal-title" id="contactModalLabel">
+              <i class="bi bi-envelope me-2"></i>Contact Us
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form id="contactForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="contactName" class="form-label"
+                    >Full Name *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactName"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="contactEmail" class="form-label"
+                    >Email Address *</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="contactEmail"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="contactPhone" class="form-label"
+                    >Phone Number</label
+                  >
+                  <input type="tel" class="form-control" id="contactPhone" />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="contactSubject" class="form-label"
+                    >Subject *</label
+                  >
+                  <select class="form-select" id="contactSubject" required>
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="appointment">Appointment Question</option>
+                    <option value="billing">Billing Question</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="emergency">Emergency Information</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message *</label>
+                <textarea
+                  class="form-control"
+                  id="contactMessage"
+                  rows="5"
+                  placeholder="Please describe your inquiry..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-check mb-3">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="contactPrivacy"
+                  required
+                />
+                <label class="form-check-label" for="contactPrivacy">
+                  I agree to the privacy policy and consent to being contacted
+                  regarding my inquiry.
+                </label>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  <i class="bi bi-send me-2"></i>Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="appointmentModal"
+      tabindex="-1"
+      aria-labelledby="appointmentModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div class="modal-header bg-success text-white border-0">
+            <h5 class="modal-title" id="appointmentModalLabel">
+              <i class="bi bi-calendar-check me-2"></i>Book Your Appointment
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form id="appointmentForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentName" class="form-label"
+                    >Full Name *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="appointmentName"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentEmail" class="form-label"
+                    >Email Address *</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="appointmentEmail"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentPhone" class="form-label"
+                    >Phone Number *</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="appointmentPhone"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentDOB" class="form-label"
+                    >Date of Birth *</label
+                  >
+                  <input
+                    type="date"
+                    class="form-control"
+                    id="appointmentDOB"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentDate" class="form-label"
+                    >Preferred Date *</label
+                  >
+                  <input
+                    type="date"
+                    class="form-control"
+                    id="appointmentDate"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentTime" class="form-label"
+                    >Preferred Time *</label
+                  >
+                  <select class="form-select" id="appointmentTime" required>
+                    <option value="">Select time</option>
+                    <option value="09:00">9:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="14:00">2:00 PM</option>
+                    <option value="15:00">3:00 PM</option>
+                    <option value="16:00">4:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentType" class="form-label"
+                    >Appointment Type *</label
+                  >
+                  <select class="form-select" id="appointmentType" required>
+                    <option value="">Select appointment type</option>
+                    <option value="consultation">General Consultation</option>
+                    <option value="checkup">Health Checkup</option>
+                    <option value="followup">Follow-up Visit</option>
+                    <option value="specialist">Specialist Consultation</option>
+                    <option value="lab">Lab Work</option>
+                    <option value="imaging">Imaging/X-Ray</option>
+                  </select>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="appointmentDoctor" class="form-label"
+                    >Preferred Doctor (Optional)</label
+                  >
+                  <select class="form-select" id="appointmentDoctor">
+                    <option value="">Any available doctor</option>
+                    <option value="dr-smith">
+                      Dr. Sarah Smith - Cardiologist
+                    </option>
+                    <option value="dr-johnson">
+                      Dr. Michael Johnson - General Medicine
+                    </option>
+                    <option value="dr-williams">
+                      Dr. Emily Williams - Pediatrician
+                    </option>
+                    <option value="dr-brown">
+                      Dr. David Brown - Orthopedic
+                    </option>
+                    <option value="dr-garcia">
+                      Dr. Maria Garcia - Neurologist
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="appointmentNotes" class="form-label"
+                  >Symptoms or Reason for Visit</label
+                >
+                <textarea
+                  class="form-control"
+                  id="appointmentNotes"
+                  rows="3"
+                  placeholder="Please describe your symptoms or reason for visit..."
+                ></textarea>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <div class="form-check">
+                    <input
+                      type="checkbox"
+                      class="form-check-input"
+                      id="appointmentUrgent"
+                      required
+                    />
+                    <label class="form-check-label" for="appointmentUrgent">
+                      I confirm this is not an emergency. For emergencies,
+                      please call 911.
+                    </label>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <div class="form-check">
+                    <input
+                      type="checkbox"
+                      class="form-check-input"
+                      id="appointmentPrivacy"
+                      required
+                    />
+                    <label class="form-check-label" for="appointmentPrivacy">
+                      I agree to the privacy policy and consent to being
+                      contacted.
+                    </label>
+                  </div>
+                </div>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-success btn-lg">
+                  <i class="bi bi-calendar-check me-2"></i>Book Appointment
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="loginModal"
+      tabindex="-1"
+      aria-labelledby="loginModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+          <div class="modal-header bg-primary text-white border-0">
+            <h5 class="modal-title" id="loginModalLabel">
+              <i class="bi bi-person me-2"></i>Login
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form>
+              <div class="mb-3">
+                <label for="loginEmail" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="loginEmail"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="loginPassword" class="form-label">Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  id="loginPassword"
+                  required
+                />
+              </div>
+              <div class="mb-3 form-check">
+                <input
+                  type="checkbox"
+                  class="form-check-input"
+                  id="loginRemember"
+                />
+                <label class="form-check-label" for="loginRemember"
+                  >Remember me</label
+                >
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary">Login</button>
+              </div>
+              <div class="text-center mt-3">
+                <a href="#" class="text-decoration-none">Forgot password?</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <div class="footer-brand">
+              <div class="brand-icon mb-3">
+                <i class="bi bi-heart-pulse-fill text-white"></i>
+              </div>
+              <h5 class="text-white mb-3">HealthFirst Hospital</h5>
+              <p class="text-light">
+                Providing quality healthcare services to our community since
+                1995. Your health is our priority.
+              </p>
+              <div class="social-links">
+                <a href="#" class="social-link"
+                  ><i class="bi bi-facebook"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="bi bi-twitter"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="bi bi-instagram"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="bi bi-linkedin"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6 class="text-white mb-3">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Doctors</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="text-white mb-3">Services</h6>
+            <ul class="footer-links">
+              <li><a href="#">Primary Care</a></li>
+              <li><a href="#">Emergency Care</a></li>
+              <li><a href="#">Specialist Care</a></li>
+              <li><a href="#">Lab Services</a></li>
+              <li><a href="#">Telemedicine</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 mb-4">
+            <h6 class="text-white mb-3">Contact Info</h6>
+            <div class="contact-info">
+              <p>
+                <i class="bi bi-geo-alt me-2"></i>123 Healthcare Ave, MD 12345
+              </p>
+              <p><i class="bi bi-telephone me-2"></i>0309 3305975</p>
+              <p><i class="bi bi-envelope me-2"></i>Sajjadabro4955@gmail.com</p>
+              <p><i class="bi bi-clock me-2"></i>24/7 Emergency Care</p>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="text-light mb-0">
+              &copy; 2024 HealthFirst Hospital. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-light text-decoration-none me-3"
+              >Privacy Policy</a
+            >
+            <a href="#" class="text-light text-decoration-none me-3"
+              >Terms of Service</a
+            >
+            <a href="#" class="text-light text-decoration-none"
+              >Cookie Policy</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
